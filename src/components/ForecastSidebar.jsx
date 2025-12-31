@@ -44,7 +44,7 @@ const ForecastSidebar = ({ hourlyData }) => {
   // LOGIC: Ambil indeks waktu saat ini untuk menampilkan ramalan ke depan
   const currentHour = new Date().getHours();
   
-  // Kita ambil 6 data poin mulai dari jam sekarang
+  // ambil 6 data poin mulai dari jam sekarang
   // Data Open-Meteo dimulai dari jam 00:00, jadi index sama dengan jam
   const displayHours = hourlyData.time
     .map((t, i) => i)
@@ -81,37 +81,3 @@ const ForecastSidebar = ({ hourlyData }) => {
 };
 
 export default ForecastSidebar;
-
-// import React from 'react';
-
-// const HourlyItem = ({ hour, temp, icon }) => (
-//   <div className="flex justify-between items-center bg-gray-800/30 p-3 rounded-xl border border-white/5 hover:bg-gray-800/50 transition">
-//     <div className="flex items-center gap-3">
-//       <span className="text-xl">{icon}</span>
-//       <span className="text-sm">{hour} PM</span>
-//     </div>
-//     <span className="font-semibold text-sm">{temp}°</span>
-//   </div>
-// );
-
-// const ForecastSidebar = () => {
-//   const hours = [3, 4, 5, 6, 7, 8];
-  
-//   return (
-//     <div className="bg-gray-900/40 border border-gray-800 rounded-3xl p-6 h-full">
-//       <div className="flex justify-between items-center mb-6">
-//         <h4 className="font-semibold">Hourly forecast</h4>
-//         <select className="bg-gray-800 text-xs p-1 rounded border border-gray-700 outline-none">
-//           <option>Tuesday</option>
-//         </select>
-//       </div>
-//       <div className="space-y-4">
-//         {hours.map((h) => (
-//           <HourlyItem key={h} hour={h} temp={20} icon="☁️" />
-//         ))}
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default ForecastSidebar;
